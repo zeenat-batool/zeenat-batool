@@ -1,103 +1,100 @@
 
 <div align="center">
 
-# Hi, I'm Zeenat Batool 
+#  Z E E N A T  B A T O O L
 
-### Aspiring Software & App Developer 
+### `Aspiring Software Developer`
 
-**BS Computer Science Student | Pakistan**
+**BSCS Student | Python | Flutter | Dart | DSA**
 
-I am a beginner developer passionate about learning,
-building projects, and improving my programming skills.
+*Turning ideas into code, one project at a time.*
 
-I enjoy exploring software development, app development,
-and problem-solving through coding.
+![Profile Views](https://komarev.com/ghpvc/?username=zeenat-batool&color=8A2BE2&style=for-the-badge)
 
 </div>
 
 ---
 
-##  About Me
+## 👩‍💻 ABOUT ME
 
--  BS Computer Science Student
--  Interested in Software Development
--  Exploring App Development with Flutter
--  Learning Python Programming
--  Practicing Data Structures & Algorithms
--  Improving my coding and problem-solving skills
--  My goal is to become a skilled Software Developer
-
----
-
-##  Languages & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-</p>
-
-## ⚙️ Tools I Use
-
-<p align="left">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+- 🎓 BS Computer Science Student
+- 💻 Aspiring Software & App Developer
+- 🐍 Learning Python Programming
+- 📱 Exploring Flutter & Dart
+- 🌐 Currently exploring Web Development
+- 🧠 Practicing Data Structures & Algorithms
+- 🚀 Interested in building real-world projects
 
 ---
 
-##  Currently Learning
+## ⚙️ TECH STACK
 
-- Python Programming
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zeenat-batool&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=00BFFF)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zeenat-batool&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=zeenat-batool&theme=tokyonight&hide_border=true&background=0D1117)
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 📚 Online Bookstore & Order Processing System
+- Database Management System
+- MySQL and Python
+- Book management and CRUD operations
+
+### 💻 Python Programming
 - Data Structures & Algorithms
-- Object-Oriented Programming
-- Dart Programming
-- Flutter App Development
-- Software Development Fundamentals
+- Problem-solving exercises
+- Beginner programming projects
 
 ---
 
-##  My Goals
+## 🎯 CURRENT GOALS
 
-- Build real-world software projects
-- Develop mobile applications
-- Improve my programming logic
-- Learn new technologies
-- Contribute to open-source projects
+- Strengthen programming fundamentals
+- Improve problem-solving skills
+- Learn JavaScript and Web Development
+- Build practical software projects
+- Contribute to GitHub regularly
 
 ---
 
-##  My Projects
+## 🌐 CONNECT WITH ME
 
-I'm currently learning and building projects.
-My repositories will showcase my coding journey
-and practical implementations.
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/zeenat-batool)
 
 ---
 
 <div align="center">
 
-###  Learning Every Day, Building Step by Step 
+### ✨ LEARN • BUILD • CREATE • REPEAT
 
-**Thanks for visiting my GitHub profile!**
+**Thanks for visiting my profile!**
 
 </div>
-
-
-<!--
-**zeenat-batool/zeenat-batool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
